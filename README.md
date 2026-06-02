@@ -1,6 +1,6 @@
 # 🏗️ SADRIS-Civil — Civil Engineering
 
-> Part of the **SADRIS Faculty Hackathon** | [← Back to Main Repo](https://github.com/your-org/SADRIS)
+> Part of the **SADRIS Faculty Hackathon** | [← Back to Main Repo](https://github.com/Cambridge-Institute-of-Technology-CEP/SADRIS)
 
 **Mentor:** Dr. Antony
 **Teams:** 2
